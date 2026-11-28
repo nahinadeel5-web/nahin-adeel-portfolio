@@ -39,9 +39,22 @@ function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
   }
 }
 
+
 const projects = [
   {
     number: "01",
+    title: "RouteWise",
+    description: "A full-featured travel planning application with secure user accounts, itinerary building, interactive maps, trip management and an integrated expense tracker.",
+    type: "Built project",
+    state: "Built",
+    tone: "sage",
+    symbol: "RW",
+    tags: ["Next.js", "TypeScript", "Supabase", "Leaflet"],
+    href: "https://routewise-mdae.vercel.app/",
+    github: "https://github.com/nahinadeel5-web/routewise",
+  },
+  {
+    number: "02",
     title: "TaskBoard",
     description: "A responsive task management app with a Kanban board, list view, priorities, due dates, search, filters and browser-based saving.",
     type: "Built project",
@@ -53,7 +66,7 @@ const projects = [
     github: "https://github.com/nahinadeel5-web/taskboard",
   },
   {
-    number: "02",
+    number: "03",
     title: "Math AI",
     description: "A learning-focused maths helper designed to make working through problems clearer, one step at a time.",
     type: "Built project",
@@ -61,11 +74,11 @@ const projects = [
     tone: "lilac",
     symbol: "∑",
     tags: ["Python", "AI", "Problem solving"],
-     href: "https://math-ai-98zdeaefmbtt6jf4bwvhdf.streamlit.app/",
-  github: "https://github.com/nahinadeel5-web/Math-AI",
+    href: "https://math-ai-98zdeaefmbtt6jf4bwvhdf.streamlit.app/",
+    github: "https://github.com/nahinadeel5-web/Math-AI",
   },
   {
-    number: "03",
+    number: "04",
     title: "PDF & File Toolkit",
     description: "A practical file utility concept for converting documents, compressing files and keeping common tasks together.",
     type: "Built project",
@@ -76,7 +89,7 @@ const projects = [
     href: "#contact",
   },
   {
-    number: "04",
+    number: "05",
     title: "Business Desk",
     description: "A compact workspace concept for organising clients, tracking invoices and understanding business activity.",
     type: "Portfolio build",
@@ -87,7 +100,7 @@ const projects = [
     href: "#contact",
   },
   {
-    number: "05",
+    number: "06",
     title: "Support Studio",
     description: "A document-aware support assistant concept that helps people find answers from a focused knowledge base.",
     type: "Portfolio build",
@@ -98,7 +111,7 @@ const projects = [
     href: "#contact",
   },
   {
-    number: "06",
+    number: "07",
     title: "Pocket Ledger",
     description: "A simple personal finance tracker concept for recording income, expenses and monthly spending patterns.",
     type: "Portfolio build",
@@ -109,6 +122,7 @@ const projects = [
     href: "#contact",
   },
 ];
+
 
 const skills = [
   { name: "Python", mark: "Py", tone: "skill-purple" },
