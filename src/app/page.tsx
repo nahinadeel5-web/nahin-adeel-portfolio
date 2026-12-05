@@ -1,8 +1,18 @@
+
 "use client";
 
 import { useState } from "react";
 
-type IconName = "github" | "moon" | "sun" | "arrow" | "mail" | "leaf" | "code" | "spark" | "download";
+type IconName =
+  | "github"
+  | "moon"
+  | "sun"
+  | "arrow"
+  | "mail"
+  | "leaf"
+  | "code"
+  | "spark"
+  | "download";
 
 function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
   const common = {
@@ -39,12 +49,24 @@ function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
   }
 }
 
-
 const projects = [
   {
     number: "01",
+    title: "Seekr",
+    description:
+      "An independent Java search engine built from scratch, featuring web crawling, inverted indexing, TF-IDF and BM25 ranking, PostgreSQL persistence and a Spring Boot REST API.",
+    type: "Built project",
+    state: "Built",
+    tone: "lilac",
+    symbol: "S",
+    tags: ["Java", "Spring Boot", "PostgreSQL", "Docker", "JUnit 5"],
+    href: "https://github.com/nahinadeel5-web/seekr",
+  },
+  {
+    number: "02",
     title: "RouteWise",
-    description: "A full-featured travel planning application with secure user accounts, itinerary building, interactive maps, trip management and an integrated expense tracker.",
+    description:
+      "A full-featured travel planning application with secure user accounts, itinerary building, interactive maps, trip management and an integrated expense tracker.",
     type: "Built project",
     state: "Built",
     tone: "sage",
@@ -54,9 +76,10 @@ const projects = [
     github: "https://github.com/nahinadeel5-web/routewise",
   },
   {
-    number: "02",
+    number: "03",
     title: "TaskBoard",
-    description: "A responsive task management app with a Kanban board, list view, priorities, due dates, search, filters and browser-based saving.",
+    description:
+      "A responsive task management app with a Kanban board, list view, priorities, due dates, search, filters and browser-based saving.",
     type: "Built project",
     state: "Built",
     tone: "blue",
@@ -66,9 +89,10 @@ const projects = [
     github: "https://github.com/nahinadeel5-web/taskboard",
   },
   {
-    number: "03",
+    number: "04",
     title: "Math AI",
-    description: "A learning-focused maths helper designed to make working through problems clearer, one step at a time.",
+    description:
+      "A learning-focused maths helper designed to make working through problems clearer, one step at a time.",
     type: "Built project",
     state: "Built",
     tone: "lilac",
@@ -78,9 +102,10 @@ const projects = [
     github: "https://github.com/nahinadeel5-web/Math-AI",
   },
   {
-    number: "04",
+    number: "05",
     title: "PDF & File Toolkit",
-    description: "A practical file utility concept for converting documents, compressing files and keeping common tasks together.",
+    description:
+      "A practical file utility concept for converting documents, compressing files and keeping common tasks together.",
     type: "Built project",
     state: "Built",
     tone: "peach",
@@ -89,9 +114,10 @@ const projects = [
     href: "#contact",
   },
   {
-    number: "05",
+    number: "06",
     title: "Business Desk",
-    description: "A compact workspace concept for organising clients, tracking invoices and understanding business activity.",
+    description:
+      "A compact workspace concept for organising clients, tracking invoices and understanding business activity.",
     type: "Portfolio build",
     state: "Planned",
     tone: "sage",
@@ -100,9 +126,10 @@ const projects = [
     href: "#contact",
   },
   {
-    number: "06",
+    number: "07",
     title: "Support Studio",
-    description: "A document-aware support assistant concept that helps people find answers from a focused knowledge base.",
+    description:
+      "A document-aware support assistant concept that helps people find answers from a focused knowledge base.",
     type: "Portfolio build",
     state: "Planned",
     tone: "rose",
@@ -111,9 +138,10 @@ const projects = [
     href: "#contact",
   },
   {
-    number: "07",
+    number: "08",
     title: "Pocket Ledger",
-    description: "A simple personal finance tracker concept for recording income, expenses and monthly spending patterns.",
+    description:
+      "A simple personal finance tracker concept for recording income, expenses and monthly spending patterns.",
     type: "Portfolio build",
     state: "Planned",
     tone: "butter",
@@ -123,9 +151,9 @@ const projects = [
   },
 ];
 
-
 const skills = [
   { name: "Python", mark: "Py", tone: "skill-purple" },
+  { name: "Java", mark: "J", tone: "skill-orange" },
   { name: "JavaScript", mark: "JS", tone: "skill-gold" },
   { name: "TypeScript", mark: "TS", tone: "skill-blue" },
   { name: "React", mark: "⚛", tone: "skill-cyan" },
@@ -152,30 +180,54 @@ export default function Home() {
           <span>Nahin Adeel<span className="brand-dot">.</span></span>
         </a>
 
-        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">
+        <button
+          className="menu-toggle"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle navigation"
+        >
           <span /><span /><span />
         </button>
 
         <nav className={menuOpen ? "nav-links open" : "nav-links"} aria-label="Main navigation">
           {["Home", "About", "Projects", "Skills", "Contact"].map((item) => (
-            <a key={item} href={`#${item.toLowerCase()}`} onClick={() => setMenuOpen(false)}>{item}</a>
+            <a
+              key={item}
+              href={`#${item.toLowerCase()}`}
+              onClick={() => setMenuOpen(false)}
+            >
+              {item}
+            </a>
           ))}
         </nav>
 
         <div className="top-actions">
-          <a className="icon-button" href="https://github.com/nahinadeel5-web" target="_blank" rel="noreferrer" aria-label="GitHub profile">
+          <a
+            className="icon-button"
+            href="https://github.com/nahinadeel5-web"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub profile"
+          >
             <Icon name="github" />
           </a>
-          <button className="icon-button" onClick={() => setDark(!dark)} aria-label="Toggle dark mode">
+          <button
+            className="icon-button"
+            onClick={() => setDark(!dark)}
+            aria-label="Toggle dark mode"
+          >
             <Icon name={dark ? "sun" : "moon"} />
           </button>
-          <a className="button button-small button-primary" href="#contact">Let&apos;s talk <Icon name="arrow" size={15} /></a>
+          <a className="button button-small button-primary" href="#contact">
+            Let&apos;s talk <Icon name="arrow" size={15} />
+          </a>
         </div>
       </header>
 
       <section className="hero section-wrap" id="home">
         <div className="hero-copy">
-          <div className="eyebrow"><span className="eyebrow-dot" /> IT Student · Developer · Curious Builder</div>
+          <div className="eyebrow">
+            <span className="eyebrow-dot" /> IT Student · Developer · Curious Builder
+          </div>
           <p className="script-intro">Hello, I&apos;m</p>
           <h1>Nahin <em>Adeel</em><span className="heading-flourish">✳</span></h1>
           <h2>Developer <span>&amp;</span> problem solver</h2>
@@ -183,11 +235,15 @@ export default function Home() {
             I build thoughtful digital tools, explore new technologies, and turn practical ideas into useful web experiences.
           </p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#projects">Explore my projects <Icon name="arrow" /></a>
-            <a className="button button-outline" href="/Nahin-Adeel-CV.pdf" download>Download CV <Icon name="download" /></a>
+            <a className="button button-primary" href="#projects">
+              Explore my projects <Icon name="arrow" />
+            </a>
+            <a className="button button-outline" href="/Nahin-Adeel-CV.pdf" download>
+              Download CV <Icon name="download" />
+            </a>
           </div>
           <div className="hero-stats">
-            <div><strong>3</strong><span>Projects built</span></div>
+            <div><strong>4</strong><span>Projects built</span></div>
             <i />
             <div><strong>BS IT</strong><span>Currently studying</span></div>
             <i />
@@ -197,7 +253,10 @@ export default function Home() {
 
         <div className="hero-art" aria-label="Illustration of a calm creative coding desk">
           <div className="art-sun" />
-          <div className="art-note"><span>little reminder</span><strong>Dream it.<br/>Build it. ♡</strong></div>
+          <div className="art-note">
+            <span>little reminder</span>
+            <strong>Dream it.<br />Build it. ♡</strong>
+          </div>
           <div className="art-plant plant-back"><i /><i /><i /><i /><b /></div>
           <div className="art-books"><span>MAKE</span><span>CREATE</span><span>REPEAT</span></div>
           <div className="desk">
@@ -206,10 +265,10 @@ export default function Home() {
                 <div className="screen-top"><b /><b /><b /><span>my-next-project.tsx</span></div>
                 <div className="code-lines">
                   <span className="code-pink">const</span> idea = <span className="code-green">&quot;something useful&quot;</span>;
-                  <br/><span className="code-purple">function</span> <span className="code-yellow">build</span>() {"{"}
-                  <br/>&nbsp;&nbsp;return <span className="code-blue"> &lt;GoodThings /&gt;</span>;
-                  <br/>{"}"}
-                  <br/><span className="code-muted">// one thoughtful step at a time</span>
+                  <br /><span className="code-purple">function</span> <span className="code-yellow">build</span>() {"{"}
+                  <br />&nbsp;&nbsp;return <span className="code-blue"> &lt;GoodThings /&gt;</span>;
+                  <br />{"}"}
+                  <br /><span className="code-muted">// one thoughtful step at a time</span>
                 </div>
               </div>
               <div className="laptop-base" />
@@ -217,35 +276,81 @@ export default function Home() {
             <div className="desk-mug">{"</>"}</div>
             <div className="desk-pot"><i /><i /><i /><b /></div>
           </div>
-          <div className="art-spark spark-a">✧</div><div className="art-spark spark-b">✦</div>
-          <div className="art-caption">A little curiosity goes a long way <span>↗</span></div>
+          <div className="art-spark spark-a">✧</div>
+          <div className="art-spark spark-b">✦</div>
+          <div className="art-caption">
+            A little curiosity goes a long way <span>↗</span>
+          </div>
         </div>
       </section>
 
       <section className="projects-section section-wrap" id="projects">
         <div className="section-intro">
-          <span className="section-kicker"><Icon name="spark" size={16}/> Selected work</span>
-          <h2>Ideas turned into<br/><em>useful things.</em></h2>
-          <p>A growing collection of projects, experiments and practical ideas. I care about making things clear, helpful and enjoyable to use.</p>
-          <a className="text-link" href="https://github.com/nahinadeel5-web" target="_blank" rel="noreferrer">Find me on GitHub <Icon name="arrow" size={16}/></a>
+          <span className="section-kicker"><Icon name="spark" size={16} /> Selected work</span>
+          <h2>Ideas turned into<br /><em>useful things.</em></h2>
+          <p>
+            A growing collection of projects, experiments and practical ideas. I care about making things clear, helpful and enjoyable to use.
+          </p>
+          <a
+            className="text-link"
+            href="https://github.com/nahinadeel5-web"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Find me on GitHub <Icon name="arrow" size={16} />
+          </a>
         </div>
+
         <div className="project-grid">
           {projects.map((project) => (
             <article className={`project-card ${project.tone}`} key={project.number}>
               <div className="project-art">
                 <span className="project-number">{project.number}</span>
                 <div className="project-symbol">{project.symbol}</div>
-                <span className="project-orbit orbit-one" /><span className="project-orbit orbit-two" />
+                <span className="project-orbit orbit-one" />
+                <span className="project-orbit orbit-two" />
               </div>
+
               <div className="project-content">
-                <div className="project-title-row"><h3>{project.title}</h3><span className={project.state === "Built" ? "status status-built" : "status"}>{project.state}</span></div>
+                <div className="project-title-row">
+                  <h3>{project.title}</h3>
+                  <span className={project.state === "Built" ? "status status-built" : "status"}>
+                    {project.state}
+                  </span>
+                </div>
+
                 <p>{project.description}</p>
-                <div className="tag-row">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
+
+                <div className="tag-row">
+                  {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
+                </div>
+
                 <div className="project-actions">
-                  <a className="project-link" href={project.href} target={project.href.startsWith("http") ? "_blank" : undefined} rel={project.href.startsWith("http") ? "noreferrer" : undefined} aria-label={project.title === "TaskBoard" ? "Open TaskBoard live demo" : `Details about ${project.title}`}>
-                    {project.title === "TaskBoard" ? "Live demo" : "View details"} <Icon name="arrow" size={15}/>
+                  <a
+                    className="project-link"
+                    href={project.href}
+                    target={project.href.startsWith("http") ? "_blank" : undefined}
+                    rel={project.href.startsWith("http") ? "noreferrer" : undefined}
+                    aria-label={`Open ${project.title}`}
+                  >
+                    {project.title === "TaskBoard"
+                      ? "Live demo"
+                      : project.title === "Seekr"
+                        ? "GitHub repository"
+                        : "View details"}
+                    <Icon name="arrow" size={15} />
                   </a>
-                  {"github" in project && project.github ? <a className="project-link project-link-secondary" href={project.github} target="_blank" rel="noreferrer">Source code <Icon name="github" size={14}/></a> : null}
+
+                  {"github" in project && project.github ? (
+                    <a
+                      className="project-link project-link-secondary"
+                      href={project.github}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Source code <Icon name="github" size={14} />
+                    </a>
+                  ) : null}
                 </div>
               </div>
             </article>
@@ -255,22 +360,30 @@ export default function Home() {
 
       <section className="about-section section-wrap" id="about">
         <div className="about-visual">
-          <div className="photo-frame frame-back"><div className="frame-art frame-art-one"><span>✿</span></div></div>
-          <div className="photo-frame frame-front"><div className="frame-art frame-art-two"><span>☼</span></div></div>
-          <div className="sticky-note">Keep learning<br/>and growing <b>♡</b></div>
+          <div className="photo-frame frame-back">
+            <div className="frame-art frame-art-one"><span>✿</span></div>
+          </div>
+          <div className="photo-frame frame-front">
+            <div className="frame-art frame-art-two"><span>☼</span></div>
+          </div>
+          <div className="sticky-note">Keep learning<br />and growing <b>♡</b></div>
           <div className="leaf-doodle">〰</div>
         </div>
+
         <div className="about-copy">
-          <span className="section-kicker"><Icon name="leaf" size={16}/> A little about me</span>
-          <h2>Curious by nature.<br/><em>Developer by choice.</em></h2>
+          <span className="section-kicker"><Icon name="leaf" size={16} /> A little about me</span>
+          <h2>Curious by nature.<br /><em>Developer by choice.</em></h2>
           <p>
             I&apos;m Nahin, a BS Information Technology student who enjoys learning how digital products work and building tools that solve everyday problems. I like combining logical thinking with thoughtful design.
           </p>
           <p>
-            My interests include web development, Python, AI-assisted learning tools, and SEO content writing. I&apos;m always looking for the next thing to understand and improve.
+            My interests include web development, Python, Java, AI-assisted learning tools, and SEO content writing. I&apos;m always looking for the next thing to understand and improve.
           </p>
-          <a className="button button-primary" href="#contact">Say hello <Icon name="arrow" /></a>
+          <a className="button button-primary" href="#contact">
+            Say hello <Icon name="arrow" />
+          </a>
         </div>
+
         <div className="values-card">
           <div><span className="value-icon">✦</span><p><strong>Thoughtful work</strong><small>Useful details matter.</small></p></div>
           <div><span className="value-icon">♡</span><p><strong>Always learning</strong><small>Curiosity keeps me moving.</small></p></div>
@@ -281,10 +394,13 @@ export default function Home() {
 
       <section className="skills-section section-wrap" id="skills">
         <div className="skills-heading">
-          <span className="section-kicker"><Icon name="code" size={16}/> My toolkit</span>
-          <h2>Tools I use<br/><em>to make things.</em></h2>
-          <p>A mix of programming, web technologies and creative skills I&apos;m developing through study and hands-on projects.</p>
+          <span className="section-kicker"><Icon name="code" size={16} /> My toolkit</span>
+          <h2>Tools I use<br /><em>to make things.</em></h2>
+          <p>
+            A mix of programming, web technologies and creative skills I&apos;m developing through study and hands-on projects.
+          </p>
         </div>
+
         <div className="skills-grid">
           {skills.map((skill) => (
             <div className="skill-card" key={skill.name}>
@@ -296,23 +412,42 @@ export default function Home() {
       </section>
 
       <section className="contact-section section-wrap" id="contact">
-        <div className="contact-leaf contact-leaf-one"><Icon name="leaf" size={82}/></div>
+        <div className="contact-leaf contact-leaf-one"><Icon name="leaf" size={82} /></div>
         <div className="contact-copy">
-          <span className="contact-kicker"><Icon name="mail" size={16}/> Let&apos;s connect</span>
-          <h2>Have an idea<br/>you&apos;d like to build?</h2>
-          <p>I&apos;d be happy to hear about it. Send me a message and let&apos;s start a conversation.</p>
+          <span className="contact-kicker"><Icon name="mail" size={16} /> Let&apos;s connect</span>
+          <h2>Have an idea<br />you&apos;d like to build?</h2>
+          <p>
+            I&apos;d be happy to hear about it. Send me a message and let&apos;s start a conversation.
+          </p>
         </div>
+
         <div className="contact-details">
-          <a href="mailto:nahinadeel5@gmail.com"><span><Icon name="mail"/></span> nahinadeel5@gmail.com</a>
-          <div className="contact-note">Add your real GitHub and LinkedIn profile links here when ready.</div>
+          <a href="mailto:nahinadeel5@gmail.com">
+            <span><Icon name="mail" /></span> nahinadeel5@gmail.com
+          </a>
+          <div className="contact-note">
+            Add your real GitHub and LinkedIn profile links here when ready.
+          </div>
         </div>
-        <a className="button button-light" href="mailto:nahinadeel5@gmail.com?subject=Hello%20Nahin">Send a message <Icon name="arrow"/></a>
+
+        <a
+          className="button button-light"
+          href="mailto:nahinadeel5@gmail.com?subject=Hello%20Nahin"
+        >
+          Send a message <Icon name="arrow" />
+        </a>
       </section>
 
       <footer className="footer section-wrap">
-        <a className="brand" href="#home"><span className="brand-mark"><Icon name="leaf" size={20}/></span><span>Nahin Adeel<span className="brand-dot">.</span></span></a>
+        <a className="brand" href="#home">
+          <span className="brand-mark"><Icon name="leaf" size={20} /></span>
+          <span>Nahin Adeel<span className="brand-dot">.</span></span>
+        </a>
         <p>Designed with care · Built while learning</p>
-        <div className="footer-links"><a href="#home">Back to top ↑</a><span>© {new Date().getFullYear()} Nahin Adeel</span></div>
+        <div className="footer-links">
+          <a href="#home">Back to top ↑</a>
+          <span>© {new Date().getFullYear()} Nahin Adeel</span>
+        </div>
       </footer>
     </main>
   );
