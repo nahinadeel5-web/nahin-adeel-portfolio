@@ -53,21 +53,17 @@ const projects = [
   {
     number: "01",
     title: "Seekr",
-    description:
-      "An independent Java search engine built from scratch, featuring web crawling, inverted indexing, TF-IDF and BM25 ranking, PostgreSQL persistence and a Spring Boot REST API.",
-    type: "Built project",
+    description: "A custom Java search engine with a web crawler, inverted index, TF-IDF and BM25 ranking, PostgreSQL persistence and a Spring Boot search API.",
     state: "Built",
     tone: "lilac",
     symbol: "S",
-    tags: ["Java", "Spring Boot", "PostgreSQL", "Docker", "JUnit 5"],
+    tags: ["Java", "Spring Boot", "PostgreSQL", "Docker", "Next.js", "TypeScript"],
     href: "https://github.com/nahinadeel5-web/seekr",
   },
   {
     number: "02",
     title: "RouteWise",
-    description:
-      "A full-featured travel planning application with secure user accounts, itinerary building, interactive maps, trip management and an integrated expense tracker.",
-    type: "Built project",
+    description: "A travel planning application for organising trips, building itineraries, exploring destinations on maps and managing trip budgets.",
     state: "Built",
     tone: "sage",
     symbol: "RW",
@@ -77,91 +73,39 @@ const projects = [
   },
   {
     number: "03",
-    title: "TaskBoard",
-    description:
-      "A responsive task management app with a Kanban board, list view, priorities, due dates, search, filters and browser-based saving.",
-    type: "Built project",
-    state: "Built",
-    tone: "blue",
-    symbol: "✓",
-    tags: ["React", "TypeScript", "Vite", "Local storage"],
-    href: "https://taskboard-snowy-nine.vercel.app/",
-    github: "https://github.com/nahinadeel5-web/taskboard",
-  },
-  {
-    number: "04",
     title: "Math AI",
-    description:
-      "A learning-focused maths helper designed to make working through problems clearer, one step at a time.",
-    type: "Built project",
+    description: "A Python-powered mathematics assistant designed to help work through maths problems and understand solutions.",
     state: "Built",
     tone: "lilac",
     symbol: "∑",
-    tags: ["Python", "AI", "Problem solving"],
+    tags: ["Python", "AI"],
     href: "https://math-ai-98zdeaefmbtt6jf4bwvhdf.streamlit.app/",
     github: "https://github.com/nahinadeel5-web/Math-AI",
   },
   {
-    number: "05",
-    title: "PDF & File Toolkit",
-    description:
-      "A practical file utility concept for converting documents, compressing files and keeping common tasks together.",
-    type: "Built project",
+    number: "04",
+    title: "TaskBoard",
+    description: "A task management application for organising work with a responsive interface and browser-based data persistence.",
     state: "Built",
-    tone: "peach",
-    symbol: "PDF",
-    tags: ["Python", "File handling", "Utilities"],
-    href: "#contact",
-  },
-  {
-    number: "06",
-    title: "Business Desk",
-    description:
-      "A compact workspace concept for organising clients, tracking invoices and understanding business activity.",
-    type: "Portfolio build",
-    state: "Planned",
-    tone: "sage",
-    symbol: "BD",
-    tags: ["Next.js", "TypeScript", "Supabase"],
-    href: "#contact",
-  },
-  {
-    number: "07",
-    title: "Support Studio",
-    description:
-      "A document-aware support assistant concept that helps people find answers from a focused knowledge base.",
-    type: "Portfolio build",
-    state: "Planned",
-    tone: "rose",
-    symbol: "✳",
-    tags: ["AI", "React", "Documents"],
-    href: "#contact",
-  },
-  {
-    number: "08",
-    title: "Pocket Ledger",
-    description:
-      "A simple personal finance tracker concept for recording income, expenses and monthly spending patterns.",
-    type: "Portfolio build",
-    state: "Planned",
-    tone: "butter",
-    symbol: "₨",
-    tags: ["TypeScript", "Charts", "Supabase"],
-    href: "#contact",
+    tone: "blue",
+    symbol: "✓",
+    tags: ["React", "TypeScript", "Vite", "CSS", "localStorage"],
+    href: "https://taskboard-snowy-nine.vercel.app/",
+    github: "https://github.com/nahinadeel5-web/taskboard",
   },
 ];
 
 const skills = [
-  { name: "Python", mark: "Py", tone: "skill-purple" },
-  { name: "Java", mark: "J", tone: "skill-orange" },
-  { name: "JavaScript", mark: "JS", tone: "skill-gold" },
-  { name: "TypeScript", mark: "TS", tone: "skill-blue" },
-  { name: "React", mark: "⚛", tone: "skill-cyan" },
-  { name: "Next.js", mark: "N", tone: "skill-dark" },
-  { name: "Node.js", mark: "⬡", tone: "skill-green" },
-  { name: "Tailwind CSS", mark: "≈", tone: "skill-sky" },
-  { name: "Supabase", mark: "✦", tone: "skill-mint" },
-  { name: "MySQL", mark: "⌁", tone: "skill-orange" },
+  { name: "Python", logo: "https://cdn.simpleicons.org/python/3776AB", tone: "skill-purple" },
+  { name: "Java", logo: "https://cdn.simpleicons.org/openjdk/ED8B00", tone: "skill-orange" },
+  { name: "JavaScript", logo: "https://cdn.simpleicons.org/javascript/F7DF1E", tone: "skill-gold" },
+  { name: "TypeScript", logo: "https://cdn.simpleicons.org/typescript/3178C6", tone: "skill-blue" },
+  { name: "React", logo: "https://cdn.simpleicons.org/react/61DAFB", tone: "skill-cyan" },
+  { name: "Next.js", logo: "https://cdn.simpleicons.org/nextdotjs/000000", tone: "skill-dark" },
+  { name: "Node.js", logo: "https://cdn.simpleicons.org/nodedotjs/5FA04E", tone: "skill-green" },
+  { name: "Tailwind CSS", logo: "https://cdn.simpleicons.org/tailwindcss/06B6D4", tone: "skill-sky" },
+  { name: "Supabase", logo: "https://cdn.simpleicons.org/supabase/3FCF8E", tone: "skill-mint" },
+  { name: "MySQL", logo: "https://cdn.simpleicons.org/mysql/4479A1", tone: "skill-orange" },
   { name: "SEO Writing", mark: "Aa", tone: "skill-rose" },
 ];
 
@@ -229,7 +173,7 @@ export default function Home() {
             <span className="eyebrow-dot" /> IT Student · Developer · Curious Builder
           </div>
           <p className="script-intro">Hello, I&apos;m</p>
-          <h1>Nahin <em>Adeel</em><span className="heading-flourish">✳</span></h1>
+          <h1>Nahin <em>Adeel</em></h1>
           <h2>Developer <span>&amp;</span> problem solver</h2>
           <p className="hero-description">
             I build thoughtful digital tools, explore new technologies, and turn practical ideas into useful web experiences.
@@ -238,7 +182,7 @@ export default function Home() {
             <a className="button button-primary" href="#projects">
               Explore my projects <Icon name="arrow" />
             </a>
-            <a className="button button-outline" href="/Nahin-Adeel-CV.pdf" download>
+            <a className="button button-outline" href="/Nahin-Adeel-CV.png" target="_blank" rel="noreferrer">
               Download CV <Icon name="download" />
             </a>
           </div>
@@ -276,8 +220,7 @@ export default function Home() {
             <div className="desk-mug">{"</>"}</div>
             <div className="desk-pot"><i /><i /><i /><b /></div>
           </div>
-          <div className="art-spark spark-a">✧</div>
-          <div className="art-spark spark-b">✦</div>
+          
           <div className="art-caption">
             A little curiosity goes a long way <span>↗</span>
           </div>
@@ -286,7 +229,7 @@ export default function Home() {
 
       <section className="projects-section section-wrap" id="projects">
         <div className="section-intro">
-          <span className="section-kicker"><Icon name="spark" size={16} /> Selected work</span>
+          <span className="section-kicker"><Icon name="code" size={16} /> Selected work</span>
           <h2>Ideas turned into<br /><em>useful things.</em></h2>
           <p>
             A growing collection of projects, experiments and practical ideas. I care about making things clear, helpful and enjoyable to use.
@@ -333,11 +276,7 @@ export default function Home() {
                     rel={project.href.startsWith("http") ? "noreferrer" : undefined}
                     aria-label={`Open ${project.title}`}
                   >
-                    {project.title === "TaskBoard"
-                      ? "Live demo"
-                      : project.title === "Seekr"
-                        ? "GitHub repository"
-                        : "View details"}
+{project.href.includes("github.com") ? "Source code" : "Live demo"}
                     <Icon name="arrow" size={15} />
                   </a>
 
@@ -404,7 +343,9 @@ export default function Home() {
         <div className="skills-grid">
           {skills.map((skill) => (
             <div className="skill-card" key={skill.name}>
-              <span className={`skill-mark ${skill.tone}`}>{skill.mark}</span>
+              <span className={`skill-mark ${skill.tone}`}>
+                {"logo" in skill && skill.logo ? <img src={skill.logo} alt="" /> : skill.mark}
+              </span>
               <strong>{skill.name}</strong>
             </div>
           ))}
@@ -425,9 +366,15 @@ export default function Home() {
           <a href="mailto:nahinadeel5@gmail.com">
             <span><Icon name="mail" /></span> nahinadeel5@gmail.com
           </a>
-          <div className="contact-note">
-            Add your real GitHub and LinkedIn profile links here when ready.
-          </div>
+          <a href="https://www.linkedin.com/in/nahin-adeel/" target="_blank" rel="noreferrer">
+            <span>in</span> LinkedIn profile
+          </a>
+          <a href="https://github.com/nahinadeel5" target="_blank" rel="noreferrer">
+            <span><Icon name="github" /></span> GitHub profile
+          </a>
+          <a href="tel:+923153379273">
+            <span>☎</span> 0315 3379273
+          </a>
         </div>
 
         <a
