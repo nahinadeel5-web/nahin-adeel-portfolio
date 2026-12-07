@@ -373,7 +373,7 @@ export default function Home() {
             <span><Icon name="github" /></span> GitHub profile
           </a>
           <a href="tel:+923153379273">
-            <span>☎</span> 0315 3379273
+            <span>☎</span> 03153379273
           </a>
         </div>
 
