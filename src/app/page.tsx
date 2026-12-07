@@ -96,16 +96,16 @@ const projects = [
 ];
 
 const skills = [
-  { name: "Python", logo: "https://cdn.simpleicons.org/python/3776AB", tone: "skill-purple" },
-  { name: "Java", logo: "https://cdn.simpleicons.org/openjdk/ED8B00", tone: "skill-orange" },
-  { name: "JavaScript", logo: "https://cdn.simpleicons.org/javascript/F7DF1E", tone: "skill-gold" },
-  { name: "TypeScript", logo: "https://cdn.simpleicons.org/typescript/3178C6", tone: "skill-blue" },
-  { name: "React", logo: "https://cdn.simpleicons.org/react/61DAFB", tone: "skill-cyan" },
-  { name: "Next.js", logo: "https://cdn.simpleicons.org/nextdotjs/000000", tone: "skill-dark" },
-  { name: "Node.js", logo: "https://cdn.simpleicons.org/nodedotjs/5FA04E", tone: "skill-green" },
-  { name: "Tailwind CSS", logo: "https://cdn.simpleicons.org/tailwindcss/06B6D4", tone: "skill-sky" },
-  { name: "Supabase", logo: "https://cdn.simpleicons.org/supabase/3FCF8E", tone: "skill-mint" },
-  { name: "MySQL", logo: "https://cdn.simpleicons.org/mysql/4479A1", tone: "skill-orange" },
+  { name: "Python", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg", tone: "skill-purple" },
+  { name: "Java", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg", tone: "skill-orange" },
+  { name: "JavaScript", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg", tone: "skill-gold" },
+  { name: "TypeScript", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg", tone: "skill-blue" },
+  { name: "React", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg", tone: "skill-cyan" },
+  { name: "Next.js", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg", tone: "skill-dark" },
+  { name: "Node.js", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg", tone: "skill-green" },
+  { name: "Tailwind CSS", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg", tone: "skill-sky" },
+  { name: "Supabase", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg", tone: "skill-mint" },
+  { name: "MySQL", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg", tone: "skill-orange" },
   { name: "SEO Writing", mark: "Aa", tone: "skill-rose" },
 ];
 
@@ -344,7 +344,7 @@ export default function Home() {
           {skills.map((skill) => (
             <div className="skill-card" key={skill.name}>
               <span className={`skill-mark ${skill.tone}`}>
-                {"logo" in skill && skill.logo ? <img src={skill.logo} alt="" /> : skill.mark}
+                {"logo" in skill && skill.logo ? <img src={skill.logo} alt={`${skill.name} logo`} loading="eager" onError={(event) => { event.currentTarget.style.display = "none"; }} /> : skill.mark}
               </span>
               <strong>{skill.name}</strong>
             </div>
