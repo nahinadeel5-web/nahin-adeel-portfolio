@@ -182,7 +182,7 @@ export default function Home() {
             <a className="button button-primary" href="#projects">
               Explore my projects <Icon name="arrow" />
             </a>
-            <a className="button button-outline" href="/Nahin-Adeel-CV.png" target="_blank" rel="noreferrer">
+            <a className="button button-outline" href="/cv">
               Download CV <Icon name="download" />
             </a>
           </div>
