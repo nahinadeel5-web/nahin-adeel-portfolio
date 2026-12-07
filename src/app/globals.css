@@ -50,7 +50,7 @@ button { font: inherit; }
 .script-intro { font: italic 500 34px 'Playfair Display', serif; margin: 28px 0 -4px; color: #56336d; }
 .hero h1 { font: 600 clamp(54px, 6vw, 82px)/.98 'Playfair Display', serif; letter-spacing: -.055em; margin: 0; position: relative; }
 .hero h1 em { color: var(--purple); font-weight: 600; }
-.heading-flourish { color: #b88bd0; font: 28px 'DM Sans'; vertical-align: top; margin-left: 10px; }
+
 .hero h2 { font-size: 20px; margin: 20px 0 12px; letter-spacing: -.03em; }
 .hero h2 span { color: var(--purple); font-family: 'Playfair Display', serif; font-style: italic; }
 .hero-description { color: var(--muted); font-size: 15px; line-height: 1.8; max-width: 440px; margin: 0; }
@@ -91,7 +91,7 @@ button { font: inherit; }
 .desk-pot { position: absolute; z-index: 5; right: 3%; top: -17px; width: 46px; height: 49px; border-radius: 5px 5px 13px 13px; background: linear-gradient(90deg,#b88caa,#e1bfd4); }
 .desk-pot i { position: absolute; width: 15px; height: 32px; background: #547e5e; border-radius: 100% 0; top: -35px; left: 13px; transform: rotate(-30deg); }
 .desk-pot i:nth-child(2) { left: 26px; transform: rotate(25deg); top: -45px; }.desk-pot i:nth-child(3) { left: 0; top: -25px; transform: rotate(-60deg); }
-.art-spark { position: absolute; z-index: 4; color: #fff9f2; font-size: 28px; }.spark-a { left: 10%; top: 28%; }.spark-b { right: 9%; bottom: 32%; }
+
 .art-caption { position: absolute; z-index: 6; bottom: 16px; left: 50%; transform: translateX(-50%); color: #fff9f8; font-size: 10px; white-space: nowrap; letter-spacing: .04em; }.art-caption span { margin-left: 7px; }
 
 .projects-section { padding: 68px 0 76px; display: grid; grid-template-columns: .72fr 1.6fr; gap: 42px; border-top: 1px solid var(--line); }
@@ -134,14 +134,14 @@ button { font: inherit; }
 .skills-heading h2 { font-size: 36px; }.skills-heading p { max-width: 280px; }
 .skills-grid { display: grid; grid-template-columns: repeat(5,1fr); gap: 12px; }
 .skill-card { min-height: 112px; border: 1px solid var(--line); border-radius: 17px; background: rgba(255,255,255,.7); box-shadow: 0 6px 15px #49305a0b; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; transition: transform .2s; }.skill-card:hover { transform: translateY(-5px) rotate(-1deg); }
-.skill-card strong { font-size: 10px; }.skill-mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 13px; font-weight: 700; font-size: 18px; }.skill-purple { background: #eee2f6; color: #70429a; }.skill-gold { background: #fff0cb; color: #a77a22; }.skill-blue { background: #e1e9fb; color: #3864b1; }.skill-cyan { background: #dff3f5; color: #168ba0; }.skill-dark { background: #292334; color: white; }.skill-green { background: #e2f0df; color: #4e8b51; }.skill-sky { background: #dff1f7; color: #3e9bb7; }.skill-mint { background: #e0f3e9; color: #36966c; }.skill-orange { background: #ffeadc; color: #d16b3d; }.skill-rose { background: #f8e2eb; color: #a94f7a; }
+.skill-card strong { font-size: 10px; }.skill-mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 13px; font-weight: 700; font-size: 18px; }.skill-mark img { width: 27px; height: 27px; object-fit: contain; }.skill-purple { background: #eee2f6; color: #70429a; }.skill-gold { background: #fff0cb; color: #a77a22; }.skill-blue { background: #e1e9fb; color: #3864b1; }.skill-cyan { background: #dff3f5; color: #168ba0; }.skill-dark { background: #292334; color: white; }.skill-green { background: #e2f0df; color: #4e8b51; }.skill-sky { background: #dff1f7; color: #3e9bb7; }.skill-mint { background: #e0f3e9; color: #36966c; }.skill-orange { background: #ffeadc; color: #d16b3d; }.skill-rose { background: #f8e2eb; color: #a94f7a; }
 
 .contact-section { background: linear-gradient(115deg,#291337,#49215f 58%,#61347b); color: #fff8ff; border-radius: 28px; padding: 45px 48px; display: grid; grid-template-columns: 1.2fr 1fr auto; align-items: center; gap: 30px; overflow: hidden; margin-bottom: 30px; box-shadow: 0 20px 45px #3d1d5526; }
 .contact-section:before, .contact-section:after { content: ""; position: absolute; border: 1px solid #ffffff19; border-radius: 50%; width: 280px; height: 280px; right: 16%; top: -210px; }.contact-section:after { width: 180px; height: 180px; right: 18%; top: -155px; }
 .contact-copy, .contact-details, .contact-section > .button { position: relative; z-index: 2; }
 .contact-kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; color: #e4c8f0; text-transform: uppercase; letter-spacing: .1em; }
 .contact-copy h2 { font: 600 clamp(30px,3.5vw,43px)/1.1 'Playfair Display',serif; margin: 14px 0 10px; }.contact-copy p { color: #e1d2e8; font-size: 12px; line-height: 1.7; max-width: 360px; }
-.contact-details { display: flex; flex-direction: column; gap: 11px; }.contact-details a { display: flex; align-items: center; gap: 11px; color: white; font-size: 11px; background: #ffffff12; border: 1px solid #ffffff1d; padding: 11px 14px; border-radius: 99px; width: fit-content; }.contact-details a span { color: #e4c3f3; display: grid; place-items: center; }.contact-note { color: #d4c0df; font-size: 9px; max-width: 230px; line-height: 1.6; }
+.contact-details { display: flex; flex-direction: column; gap: 11px; }.contact-details a { display: flex; align-items: center; gap: 11px; color: white; font-size: 11px; background: #ffffff12; border: 1px solid #ffffff1d; padding: 11px 14px; border-radius: 99px; width: fit-content; }.contact-details a span { color: #e4c3f3; display: grid; place-items: center; font-weight: 700; min-width: 18px; }
 .button-light { background: #f4e8f8; color: #381b4e; white-space: nowrap; }
 .contact-leaf { position: absolute; color: #a77ac0; opacity: .18; }.contact-leaf-one { right: 32%; bottom: -24px; transform: rotate(-30deg); }
 .footer { min-height: 85px; display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--muted); }.footer .brand { color: var(--ink); font-size: 15px; }.footer p, .footer-links { font-size: 10px; }.footer-links { display: flex; gap: 20px; }.footer-links a { color: var(--purple); font-weight: 700; }
