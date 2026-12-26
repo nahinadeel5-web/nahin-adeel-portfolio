@@ -58,7 +58,8 @@ const projects = [
     tone: "peach",
     symbol: "R",
     tags: ["Next.js", "TypeScript", "Python", "FastAPI", "Groq", "GitHub API"],
-    href: "https://github.com/nahinadeel5-web/reposage",
+    href: "https://reposage-r1sc.vercel.app/",
+    github: "https://github.com/nahinadeel5-web/reposage",
   },
   {
     number: "02",
