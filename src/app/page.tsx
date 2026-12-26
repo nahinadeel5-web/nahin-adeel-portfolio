@@ -52,6 +52,16 @@ function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
 const projects = [
   {
     number: "01",
+    title: "RepoSage",
+    description: "An AI-powered codebase intelligence platform. Import a public GitHub repository, explore its files and architecture, search code by intent, and ask questions with source-backed answers.",
+    state: "Built",
+    tone: "peach",
+    symbol: "R",
+    tags: ["Next.js", "TypeScript", "Python", "FastAPI", "Groq", "GitHub API"],
+    href: "https://github.com/nahinadeel5-web/reposage",
+  },
+  {
+    number: "02",
     title: "Seekr",
     description: "A custom Java search engine with a web crawler, inverted index, TF-IDF and BM25 ranking, PostgreSQL persistence and a Spring Boot search API.",
     state: "Built",
@@ -61,7 +71,7 @@ const projects = [
     href: "https://github.com/nahinadeel5-web/seekr",
   },
   {
-    number: "02",
+    number: "03",
     title: "RouteWise",
     description: "A travel planning application for organising trips, building itineraries, exploring destinations on maps and managing trip budgets.",
     state: "Built",
@@ -72,7 +82,7 @@ const projects = [
     github: "https://github.com/nahinadeel5-web/routewise",
   },
   {
-    number: "03",
+    number: "04",
     title: "Math AI",
     description: "A Python-powered mathematics assistant designed to help work through maths problems and understand solutions.",
     state: "Built",
@@ -83,7 +93,7 @@ const projects = [
     github: "https://github.com/nahinadeel5-web/Math-AI",
   },
   {
-    number: "04",
+    number: "05",
     title: "TaskBoard",
     description: "A task management application for organising work with a responsive interface and browser-based data persistence.",
     state: "Built",
@@ -187,7 +197,7 @@ export default function Home() {
             </a>
           </div>
           <div className="hero-stats">
-            <div><strong>4</strong><span>Projects built</span></div>
+            <div><strong>5</strong><span>Projects built</span></div>
             <i />
             <div><strong>BS IT</strong><span>Currently studying</span></div>
             <i />
